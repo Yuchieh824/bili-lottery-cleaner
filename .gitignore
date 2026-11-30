@@ -1,0 +1,16 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 依赖与构建产物
+node_modules/
+dist/*.map
+
+# 开发自用的测试与预览页，不随脚本分发
+tests/
+
+# 日志与临时文件
+*.log
+*.tmp
